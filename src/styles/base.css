@@ -6,13 +6,14 @@
 
 body {
     margin: 0;
+    padding: 2.5rem 1rem;
     min-height: 100vh;
     font-family: 'Quicksand', sans-serif;
     color: white;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    /* Fallback gradient if JS is disabled */
     background: linear-gradient(-45deg, #B9E49F, #3DA597, #00617A, #003F5F);
     background-size: 400% 400%;
     animation: gradient 8s ease infinite;

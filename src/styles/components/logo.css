@@ -1,0 +1,32 @@
+.brand-logo {
+    position: relative;
+    z-index: 2;
+    margin-bottom: -2.1rem;
+}
+
+.logo-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1.75rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    backdrop-filter: blur(0.9rem);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.18);
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.logo-pill img {
+    display: block;
+    height: 2.6rem;
+    width: auto;
+    filter: drop-shadow(0 0 0.35rem rgba(255, 255, 255, 0.3));
+}
+
+.logo-pill:hover {
+    transform: translateY(-0.15rem) scale(1.03);
+    background: rgba(255, 255, 255, 0.24);
+    box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.24);
+}

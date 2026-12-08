@@ -1,7 +1,8 @@
 .glass {
     width: min(50rem, 90vw);
     min-height: 30rem;
-    padding: 1.5rem;
+    padding: 3.25rem 1.5rem 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.22);
     box-shadow: 0 0 1rem 0 rgba(0, 0, 0, 0.2);
     border-radius: 0.75rem;
     background-color: rgba(255, 255, 255, 0.15);
