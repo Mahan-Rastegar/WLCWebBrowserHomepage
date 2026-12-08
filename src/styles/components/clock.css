@@ -1,0 +1,27 @@
+#greeting {
+    font-size: 2rem;
+}
+
+#clock {
+    text-align: center;
+    display: flex;
+    align-items: baseline;
+}
+
+#hour {
+    font-size: 12rem;
+    line-height: 1;
+}
+
+#minute {
+    font-size: 5rem;
+}
+
+#timeSuffix {
+    font-size: 1.4rem;
+    margin-left: 0.4rem;
+}
+
+#question {
+    font-size: 1.5rem;
+}
