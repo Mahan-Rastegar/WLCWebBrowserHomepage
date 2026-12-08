@@ -1,0 +1,15 @@
+body.theme-late-night {
+    background-image: linear-gradient(-45deg, #767d92, #2f4562, #152642, #081b33);
+}
+
+body.theme-morning {
+    background-image: linear-gradient(-45deg, #fa4e5e, #f9ab9e, #99b9d0, #00b2d2);
+}
+
+body.theme-afternoon {
+    background-image: linear-gradient(-45deg, #96adcf, #4570b5, #234181, #1b2966);
+}
+
+body.theme-evening {
+    background-image: linear-gradient(-45deg, #fdec6e, #e0943d, #bc361a, #391106);
+}
