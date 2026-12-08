@@ -13,13 +13,18 @@ export async function renderTiles(dataPath = './src/data/tiles.json') {
             const li = document.createElement('li');
             const link = document.createElement('a');
             const iconEl = document.createElement('i');
+            const labelEl = document.createElement('span');
 
             link.href = url;
-            link.setAttribute('aria-label', name);
             link.title = name;
-            iconEl.className = icon;
 
-            link.appendChild(iconEl);
+            iconEl.className = icon;
+            iconEl.setAttribute('aria-hidden', 'true');
+
+            labelEl.className = 'tile-label';
+            labelEl.textContent = name;
+
+            link.append(iconEl, labelEl);
             li.appendChild(link);
             fragment.appendChild(li);
         });
