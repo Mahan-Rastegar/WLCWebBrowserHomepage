@@ -1,6 +1,6 @@
 [
     { "name": "College Website",  "url": "https://www.wlc.ac.uk",    "icon": "fa-solid fa-graduation-cap" },
-    { "name": "Student Portal",   "url": "https://www.wlc.ac.uk/student-login/", "icon": "fa-solid fa-user-group" },
+    { "name": "Student Portal",   "url": "https://www.wlcstudentportal.co.uk", "icon": "fa-solid fa-user-group" },
     { "name": "Mail",             "url": "https://mail.google.com/", "icon": "fa-solid fa-envelope" },
     { "name": "Google Classroom", "url": "https://www.classroom.google.com/", "icon": "fa-solid fa-book-open" }
 ]
