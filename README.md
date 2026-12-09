@@ -4,7 +4,7 @@ A lightweight, glassmorphic browser start page built with vanilla HTML, modular 
 It displays a live 12-hour clock, formatted date, dynamic time-of-day greetings, animated background gradients,
 and customizable quick-link tiles.
 
-![Homepage Preview](./assets/images/preview.jpg)
+![Homepage Preview](./assets/images/Screenshot.png)
 
 ## Features
 
